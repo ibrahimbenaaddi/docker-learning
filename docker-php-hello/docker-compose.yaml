@@ -1,0 +1,28 @@
+name: php_page
+
+services:
+    phpFpm:
+      image: php_fpm:1.1
+      container_name: phpFpm
+      restart: always
+      networks:
+        - php_page_network
+      
+
+    app:
+      image: php_page:1.1
+      container_name: php_page
+      restart: always
+      environment:
+        IP_PHPFPM: phpFpm
+      networks:
+        - php_page_network
+      ports:
+        - 8080:80
+      depends_on:
+        phpFpm:
+          condition: service_started 
+
+networks:
+  php_page_network:
+    name: php_page_network

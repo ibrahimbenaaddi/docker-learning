@@ -26,6 +26,7 @@ This project demonstrates how to configure services using environment variables,
 
 ```bash
 git clone https://github.com/ibrahimbenaaddi/docker-learning.git
+cd docker-learning
 cd docker-mysql-phpmyadmin
 ```
 

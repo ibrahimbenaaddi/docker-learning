@@ -22,6 +22,7 @@ This project is designed to introduce the basics of Docker, including writing a 
 
 ```bash
 git clone https://github.com/ibrahimbenaaddi/docker-learning.git
+cd docker-learning
 cd docker-static-page
 ```
 

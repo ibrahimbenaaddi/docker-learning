@@ -1,0 +1,37 @@
+name: database
+
+services:
+  mysql:
+    image: mysql:26.10
+    container_name: mysql
+    restart: always
+    networks:
+      - database_network
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    volumes:
+      - database_volume:/var/lib/mysql
+
+  phpmyadmin:
+    image: phpmyadmin:5.2.3
+    container_name: phpmyadmin
+    restart: always
+    networks:
+      - database_network
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: ${PMA_PORT}
+    ports:
+      - 8080:80/tcp
+    depends_on:
+      mysql:
+        condition: service_started 
+
+networks:
+  database_network:
+    name: database_network
+    driver: bridge
+volumes:
+  database_volume:
+    name: database_volume
+    external: true

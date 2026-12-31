@@ -25,6 +25,7 @@ This project introduces multi-container applications and demonstrates how Nginx 
 
 ```bash
 git clone https://github.com/ibrahimbenaaddi/docker-learning.git
+cd docker-learning
 cd docker-php-hello
 ```
 

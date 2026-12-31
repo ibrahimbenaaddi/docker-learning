@@ -29,3 +29,30 @@ A collection of five hands-on projects designed to learn Docker step by step, fr
 
 ---
 
+### 2. `docker-php-hello`
+
+**Description:** A simple PHP page that displays basic information using the nginx and php-fpm images.
+
+**What you'll learn:**
+- Copying application files with `COPY`.
+- Setting the working directory with `WORKDIR`.
+- Serving PHP pages with Nginx and PHP-FPM.
+
+**Technologies:** PHP, Nginx, Docker.
+
+---
+
+### 3. `docker-mysql-phpmyadmin`
+
+**Description:** A MySQL database with phpMyAdmin for database management, configured using Docker Compose.
+
+**What you'll learn:**
+- Defining multiple services with Docker Compose.
+- Connecting containers through a Docker network.
+- Persisting database data with volumes.
+- Configuring services using environment variables.
+- Accessing MySQL through phpMyAdmin.
+
+**Technologies:** MySQL, phpMyAdmin, Docker Compose.
+
+---
